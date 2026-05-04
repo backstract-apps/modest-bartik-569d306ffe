@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: modest-bartik-569d306ffe-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: modest-bartik-569d306ffe
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
